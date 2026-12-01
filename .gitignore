@@ -1,0 +1,40 @@
+# Secrets & local AI config
+.ai_env
+*.env
+config/ai_config.json
+
+# User runtime data, logs & caches
+data/
+*.log
+*.cfg
+*.wf
+*.bmp
+*.png
+!assets/app_icon.png
+
+# User & generated media assets (regenerate demo assets with scripts/gen_media_assets.py)
+media/
+assets/photos/
+assets/fonts/*.bin
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.aac
+*.avi
+*.mp4
+*.mkv
+*.lrc
+
+# Build artifacts & archives
+*.o
+*.ko
+*.mod.c
+*.order
+*.symvers
+ai_media_terminal
+test_suite
+__pycache__/
+*.pyc
+*.tar.gz
+*.zip
